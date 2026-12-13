@@ -3,7 +3,7 @@
   <img src="./assets/header.svg" width="100%" alt="Felipe Rubel Borges · Senior QA Automation Engineer">
 </picture>
 
-Joinville, Brazil &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/feliperubelborges/) &nbsp; · &nbsp; [Email](mailto:felipe.rubel@hotmail.com)
+Joinville, Brazil &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/feliperubelborges/) &nbsp; · &nbsp; [Email](mailto:felipe.rubel@gmail.com)
 
 <details>
 <summary>Em português</summary>
