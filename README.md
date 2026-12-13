@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header.svg" width="100%" alt="Felipe Rubel Borges · Senior QA Automation Engineer">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg?v=2">
+  <img src="./assets/header.svg?v=2" width="100%" alt="Felipe Rubel Borges · Senior QA Automation Engineer">
 </picture>
 
 Joinville, Brazil &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/feliperubelborges/) &nbsp; · &nbsp; [Email](mailto:felipe.rubel@gmail.com)
