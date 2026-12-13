@@ -1,30 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
-  <title id="title">Felipe Rubel Borges — Senior QA Automation Engineer / SDET</title>
-  <desc id="desc">Test strategy, API testing and continuous delivery. A dark navy banner with teal accents and a decorative connected test flow.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#142a3d"/></linearGradient>
-    <linearGradient id="accent"><stop stop-color="#2dd4bf"/><stop offset="1" stop-color="#7dd3fc"/></linearGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#94a3b8" stroke-opacity=".055"/></pattern>
-  </defs>
-  <rect width="1200" height="350" rx="20" fill="url(#bg)"/>
-  <rect width="1200" height="350" rx="20" fill="url(#grid)"/>
-  <rect x="54" y="55" width="45" height="4" rx="2" fill="url(#accent)"/>
-  <text x="54" y="94" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="3" fill="#5eead4">QUALITY ENGINEERING</text>
-  <text x="51" y="158" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="700" letter-spacing="-1" fill="#f8fafc">Felipe Rubel Borges</text>
-  <text x="54" y="202" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#cbd5e1">Senior QA Automation Engineer / SDET</text>
-  <text x="54" y="252" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#94a3b8">TEST STRATEGY</text>
-  <circle cx="207" cy="247" r="3" fill="#2dd4bf"/>
-  <text x="224" y="252" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#94a3b8">API TESTING</text>
-  <circle cx="347" cy="247" r="3" fill="#2dd4bf"/>
-  <text x="364" y="252" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#94a3b8">CI/CD</text>
-  <g transform="translate(826 79)">
-    <rect width="315" height="194" rx="14" fill="#0b1220" stroke="#284455"/>
-    <circle cx="21" cy="22" r="4" fill="#3e6172"/><circle cx="36" cy="22" r="4" fill="#3e6172"/><circle cx="51" cy="22" r="4" fill="#3e6172"/>
-    <path d="M0 43H315" stroke="#284455"/>
-    <text x="23" y="77" font-family="monospace" font-size="12" letter-spacing="1" fill="#94a3b8">QUALITY THROUGHOUT DELIVERY</text>
-    <path d="M50 116H265" stroke="#2dd4bf" stroke-opacity=".5" stroke-width="2"/>
-    <g fill="#142a3d" stroke="#5eead4" stroke-width="2"><circle cx="50" cy="116" r="10"/><circle cx="157" cy="116" r="10"/><circle cx="265" cy="116" r="10"/></g>
-    <g fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle"><text x="50" y="151">PLAN</text><text x="157" y="151">TEST</text><text x="265" y="151">OBSERVE</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Felipe Rubel Borges · Senior QA Automation Engineer</title>
+  <desc id="desc">A small orange car on a mountain road among southern Brazilian araucaria trees.</desc>
+  <rect width="1200" height="300" fill="#FBF1DA"/>
+  <circle cx="994" cy="107" r="73" fill="#FF905A"/>
+  <path fill="#FFFEF5" d="M709 95Q720 86 744 87Q769 61 800 81Q815 78 828 89L865 95ZM1034 55Q1046 50 1072 50Q1096 31 1118 46L1134 45L1153 55Z"/>
+  <path fill="none" stroke="#255653" stroke-width="3.5" stroke-linecap="round" d="M842 50Q852 49 858 56Q862 47 874 44M890 71Q897 69 901 74Q904 67 912 65"/>
+  <path fill="#DFCAA0" d="M520 266L657 213L704 184L733 181L788 141L811 144L839 128L881 144L904 135L920 142L962 123L1000 139L1061 108L1130 130L1200 90V300H520Z"/>
+  <path fill="#9FBDA7" d="M395 282L559 249L647 231L700 212L771 181L821 173L881 157L919 167L963 144L992 152L1069 124L1101 132L1200 113V300H395Z"/>
+  <path fill="#568881" d="M281 300Q427 251 551 261T759 220L823 190L889 182L933 189L1013 158L1051 163L1125 127L1200 146V300Z"/>
+    <g transform="translate(795 231) scale(0.74)" fill="#20535A">
+      <path d="M-3 0L-1-105H1L3 0ZM0-67Q-39-69-48-93L-39-85Q-25-74 0-71Q27-77 39-88L46-94Q37-74 0-67ZM0-87Q-22-89-29-101Q-8-88 0-92Q17-94 29-104Q25-91 0-87Z"/>
+      <path d="M-37-101L-34-106L-29-105L-26-110L-16-109L-7-114L-3-112L3-117L13-112L19-113L25-109L32-108L37-101L25-100L17-102L9-99L-4-100L-21-102L-23-100ZM-55-92L-51-99L-44-98L-42-101L-33-97L-27-98L-23-94L-14-93L-9-88L-21-89L-28-86L-34-88L-45-87ZM13-91L23-96L27-95L36-101L42-99L45-101L51-97L55-92L43-91L37-88L30-90L23-87Z"/>
+    </g>
+    <g transform="translate(743 252) scale(0.5)" fill="#20535A">
+      <path d="M-3 0L-1-105H1L3 0ZM0-67Q-39-69-48-93L-39-85Q-25-74 0-71Q27-77 39-88L46-94Q37-74 0-67ZM0-87Q-22-89-29-101Q-8-88 0-92Q17-94 29-104Q25-91 0-87Z"/>
+      <path d="M-37-101L-34-106L-29-105L-26-110L-16-109L-7-114L-3-112L3-117L13-112L19-113L25-109L32-108L37-101L25-100L17-102L9-99L-4-100L-21-102L-23-100ZM-55-92L-51-99L-44-98L-42-101L-33-97L-27-98L-23-94L-14-93L-9-88L-21-89L-28-86L-34-88L-45-87ZM13-91L23-96L27-95L36-101L42-99L45-101L51-97L55-92L43-91L37-88L30-90L23-87Z"/>
+    </g>
+    <g transform="translate(1150 218) scale(1.06)" fill="#20535A">
+      <path d="M-3 0L-1-105H1L3 0ZM0-67Q-39-69-48-93L-39-85Q-25-74 0-71Q27-77 39-88L46-94Q37-74 0-67ZM0-87Q-22-89-29-101Q-8-88 0-92Q17-94 29-104Q25-91 0-87Z"/>
+      <path d="M-37-101L-34-106L-29-105L-26-110L-16-109L-7-114L-3-112L3-117L13-112L19-113L25-109L32-108L37-101L25-100L17-102L9-99L-4-100L-21-102L-23-100ZM-55-92L-51-99L-44-98L-42-101L-33-97L-27-98L-23-94L-14-93L-9-88L-21-89L-28-86L-34-88L-45-87ZM13-91L23-96L27-95L36-101L42-99L45-101L51-97L55-92L43-91L37-88L30-90L23-87Z"/>
+    </g>
+    <g transform="translate(1098 237) scale(0.71)" fill="#20535A">
+      <path d="M-3 0L-1-105H1L3 0ZM0-67Q-39-69-48-93L-39-85Q-25-74 0-71Q27-77 39-88L46-94Q37-74 0-67ZM0-87Q-22-89-29-101Q-8-88 0-92Q17-94 29-104Q25-91 0-87Z"/>
+      <path d="M-37-101L-34-106L-29-105L-26-110L-16-109L-7-114L-3-112L3-117L13-112L19-113L25-109L32-108L37-101L25-100L17-102L9-99L-4-100L-21-102L-23-100ZM-55-92L-51-99L-44-98L-42-101L-33-97L-27-98L-23-94L-14-93L-9-88L-21-89L-28-86L-34-88L-45-87ZM13-91L23-96L27-95L36-101L42-99L45-101L51-97L55-92L43-91L37-88L30-90L23-87Z"/>
+    </g>
+  <path fill="#20535A" d="M0 264Q75 244 194 263T378 271Q463 257 558 265T732 233L776 211L823 220L877 214L945 224L1057 198L1106 202L1200 161V300H0Z"/>
+  <path fill="#122F37" d="M0 276Q129 259 317 285T663 274Q824 225 1200 241V300H0Z"/>
+  <path fill="#FECC89" d="M669 300Q863 254 1200 264V269Q871 259 730 300ZM869 300Q1016 281 1200 286V290Q1043 285 916 300Z"/>
+  <g transform="translate(842 160)">
+    <ellipse cx="104" cy="88" rx="124" ry="6" fill="#08191F"/>
+    <path fill="#122930" d="M3 77L4 45L24 11L21 5L106 4Q132 4 162 33L198 40Q214 43 215 67L219 75L210 82H11Z"/>
+    <path fill="#FA693C" d="M3 70L5 43L24 11L19 6L109 6Q128 6 162 34L195 39Q207 40 211 52L214 68L201 74H14Z"/>
+    <path fill="#FFAF64" d="M5 44L161 34L196 39L203 42L8 51Z"/>
+    <path fill="#122930" d="M15 40L30 11H108Q124 11 153 34Z"/>
+    <path fill="#ACCBC2" d="M22 36L33 15H47L42 35ZM49 35L53 15H87L86 33ZM94 33V15H108Q122 15 143 31Z"/>
+    <path fill="#F4E7BC" d="M97 32L112 16L122 20L111 32ZM58 35L76 15H83L67 34Z"/>
+    <path fill="#172F35" d="M136 34L135 28L146 27L149 34ZM70 44H81V47H70ZM116 42H127V45H116ZM-1 66H22V76H0ZM197 68H219V76H197Z"/>
+    <path fill="#FFEDAF" d="M193 46L207 47L211 55H201Z"/>
+    <path fill="#AC3329" d="M3 46H17L11 57H3Z"/>
+    <path d="M88 39V69H139M47 41L48 47" fill="none" stroke="#A04025" stroke-width="1.5"/>
+    <path d="M18 76a24 24 0 0 1 48 0M150 76a24 24 0 0 1 48 0" fill="#142D35"/>
+    <g fill="#FFDB9F" stroke="#0A1B21" stroke-width="8">
+      <circle cx="42" cy="75" r="15"/><circle cx="174" cy="75" r="15"/>
+    </g>
+    <g fill="#27474B"><circle cx="42" cy="75" r="6"/><circle cx="174" cy="75" r="6"/></g>
   </g>
-  <rect x="54" y="303" width="1087" height="1" fill="#284455"/>
+  <text x="48" y="142" fill="#123338" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="67" letter-spacing="-2">Felipe Rubel Borges</text>
+  <text x="52" y="202" fill="#255653" font-family="Arial, Helvetica, sans-serif" font-size="39">Senior QA Automation Engineer</text>
 </svg>
