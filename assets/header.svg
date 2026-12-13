@@ -1,50 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
   <title id="title">Felipe Rubel Borges · Senior QA Automation Engineer</title>
-  <desc id="desc">A small orange car on a mountain road among southern Brazilian araucaria trees.</desc>
+  <desc id="desc">Three test cases in a test runner. Two pass. A magnifier reveals a pixel bug in the failed case.</desc>
   <rect width="1200" height="300" fill="#FBF1DA"/>
-  <circle cx="994" cy="107" r="73" fill="#FF905A"/>
-  <path fill="#FFFEF5" d="M709 95Q720 86 744 87Q769 61 800 81Q815 78 828 89L865 95ZM1034 55Q1046 50 1072 50Q1096 31 1118 46L1134 45L1153 55Z"/>
-  <path fill="none" stroke="#255653" stroke-width="3.5" stroke-linecap="round" d="M842 50Q852 49 858 56Q862 47 874 44M890 71Q897 69 901 74Q904 67 912 65"/>
-  <path fill="#DFCAA0" d="M520 266L657 213L704 184L733 181L788 141L811 144L839 128L881 144L904 135L920 142L962 123L1000 139L1061 108L1130 130L1200 90V300H520Z"/>
-  <path fill="#9FBDA7" d="M395 282L559 249L647 231L700 212L771 181L821 173L881 157L919 167L963 144L992 152L1069 124L1101 132L1200 113V300H395Z"/>
-  <path fill="#568881" d="M281 300Q427 251 551 261T759 220L823 190L889 182L933 189L1013 158L1051 163L1125 127L1200 146V300Z"/>
-    <g transform="translate(795 231) scale(0.74)" fill="#20535A">
-      <path d="M-3 0L-1-105H1L3 0ZM0-67Q-39-69-48-93L-39-85Q-25-74 0-71Q27-77 39-88L46-94Q37-74 0-67ZM0-87Q-22-89-29-101Q-8-88 0-92Q17-94 29-104Q25-91 0-87Z"/>
-      <path d="M-37-101L-34-106L-29-105L-26-110L-16-109L-7-114L-3-112L3-117L13-112L19-113L25-109L32-108L37-101L25-100L17-102L9-99L-4-100L-21-102L-23-100ZM-55-92L-51-99L-44-98L-42-101L-33-97L-27-98L-23-94L-14-93L-9-88L-21-89L-28-86L-34-88L-45-87ZM13-91L23-96L27-95L36-101L42-99L45-101L51-97L55-92L43-91L37-88L30-90L23-87Z"/>
-    </g>
-    <g transform="translate(743 252) scale(0.5)" fill="#20535A">
-      <path d="M-3 0L-1-105H1L3 0ZM0-67Q-39-69-48-93L-39-85Q-25-74 0-71Q27-77 39-88L46-94Q37-74 0-67ZM0-87Q-22-89-29-101Q-8-88 0-92Q17-94 29-104Q25-91 0-87Z"/>
-      <path d="M-37-101L-34-106L-29-105L-26-110L-16-109L-7-114L-3-112L3-117L13-112L19-113L25-109L32-108L37-101L25-100L17-102L9-99L-4-100L-21-102L-23-100ZM-55-92L-51-99L-44-98L-42-101L-33-97L-27-98L-23-94L-14-93L-9-88L-21-89L-28-86L-34-88L-45-87ZM13-91L23-96L27-95L36-101L42-99L45-101L51-97L55-92L43-91L37-88L30-90L23-87Z"/>
-    </g>
-    <g transform="translate(1150 218) scale(1.06)" fill="#20535A">
-      <path d="M-3 0L-1-105H1L3 0ZM0-67Q-39-69-48-93L-39-85Q-25-74 0-71Q27-77 39-88L46-94Q37-74 0-67ZM0-87Q-22-89-29-101Q-8-88 0-92Q17-94 29-104Q25-91 0-87Z"/>
-      <path d="M-37-101L-34-106L-29-105L-26-110L-16-109L-7-114L-3-112L3-117L13-112L19-113L25-109L32-108L37-101L25-100L17-102L9-99L-4-100L-21-102L-23-100ZM-55-92L-51-99L-44-98L-42-101L-33-97L-27-98L-23-94L-14-93L-9-88L-21-89L-28-86L-34-88L-45-87ZM13-91L23-96L27-95L36-101L42-99L45-101L51-97L55-92L43-91L37-88L30-90L23-87Z"/>
-    </g>
-    <g transform="translate(1098 237) scale(0.71)" fill="#20535A">
-      <path d="M-3 0L-1-105H1L3 0ZM0-67Q-39-69-48-93L-39-85Q-25-74 0-71Q27-77 39-88L46-94Q37-74 0-67ZM0-87Q-22-89-29-101Q-8-88 0-92Q17-94 29-104Q25-91 0-87Z"/>
-      <path d="M-37-101L-34-106L-29-105L-26-110L-16-109L-7-114L-3-112L3-117L13-112L19-113L25-109L32-108L37-101L25-100L17-102L9-99L-4-100L-21-102L-23-100ZM-55-92L-51-99L-44-98L-42-101L-33-97L-27-98L-23-94L-14-93L-9-88L-21-89L-28-86L-34-88L-45-87ZM13-91L23-96L27-95L36-101L42-99L45-101L51-97L55-92L43-91L37-88L30-90L23-87Z"/>
-    </g>
-  <path fill="#20535A" d="M0 264Q75 244 194 263T378 271Q463 257 558 265T732 233L776 211L823 220L877 214L945 224L1057 198L1106 202L1200 161V300H0Z"/>
-  <path fill="#122F37" d="M0 276Q129 259 317 285T663 274Q824 225 1200 241V300H0Z"/>
-  <path fill="#FECC89" d="M669 300Q863 254 1200 264V269Q871 259 730 300ZM869 300Q1016 281 1200 286V290Q1043 285 916 300Z"/>
-  <g transform="translate(842 160)">
-    <ellipse cx="104" cy="88" rx="124" ry="6" fill="#08191F"/>
-    <path fill="#122930" d="M3 77L4 45L24 11L21 5L106 4Q132 4 162 33L198 40Q214 43 215 67L219 75L210 82H11Z"/>
-    <path fill="#FA693C" d="M3 70L5 43L24 11L19 6L109 6Q128 6 162 34L195 39Q207 40 211 52L214 68L201 74H14Z"/>
-    <path fill="#FFAF64" d="M5 44L161 34L196 39L203 42L8 51Z"/>
-    <path fill="#122930" d="M15 40L30 11H108Q124 11 153 34Z"/>
-    <path fill="#ACCBC2" d="M22 36L33 15H47L42 35ZM49 35L53 15H87L86 33ZM94 33V15H108Q122 15 143 31Z"/>
-    <path fill="#F4E7BC" d="M97 32L112 16L122 20L111 32ZM58 35L76 15H83L67 34Z"/>
-    <path fill="#172F35" d="M136 34L135 28L146 27L149 34ZM70 44H81V47H70ZM116 42H127V45H116ZM-1 66H22V76H0ZM197 68H219V76H197Z"/>
-    <path fill="#FFEDAF" d="M193 46L207 47L211 55H201Z"/>
-    <path fill="#AC3329" d="M3 46H17L11 57H3Z"/>
-    <path d="M88 39V69H139M47 41L48 47" fill="none" stroke="#A04025" stroke-width="1.5"/>
-    <path d="M18 76a24 24 0 0 1 48 0M150 76a24 24 0 0 1 48 0" fill="#142D35"/>
-    <g fill="#FFDB9F" stroke="#0A1B21" stroke-width="8">
-      <circle cx="42" cy="75" r="15"/><circle cx="174" cy="75" r="15"/>
-    </g>
-    <g fill="#27474B"><circle cx="42" cy="75" r="6"/><circle cx="174" cy="75" r="6"/></g>
+  <text x="48" y="142" fill="#123338" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-weight="bold" font-size="67" letter-spacing="-2">Felipe Rubel Borges</text>
+  <text x="52" y="202" fill="#255653" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="39">Senior QA Automation Engineer</text>
+
+  <g fill="none" stroke="#90B5A8" stroke-width="4">
+    <path d="M675 115H733L767 81H820M708 150H830M690 185H731L775 229H830M1040 97H1094L1136 55H1200M1075 136H1128L1150 114H1200M1055 173H1200"/>
+    <circle cx="668" cy="115" r="7"/><circle cx="700" cy="150" r="7"/><circle cx="682" cy="185" r="7"/>
   </g>
-  <text x="48" y="142" fill="#123338" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="67" letter-spacing="-2">Felipe Rubel Borges</text>
-  <text x="52" y="202" fill="#255653" font-family="Arial, Helvetica, sans-serif" font-size="39">Senior QA Automation Engineer</text>
+  <g fill="#FF7443">
+    <circle cx="750" cy="98" r="7"/><circle cx="1115" cy="76" r="7"/><circle cx="1164" cy="173" r="7"/>
+  </g>
+
+  <rect x="784" y="54" width="280" height="212" rx="20" fill="#A9CABE"/>
+  <rect x="797" y="40" width="280" height="212" rx="18" fill="#153A40" stroke="#143E41" stroke-width="6"/>
+  <path d="M800 83H1074" stroke="#6E9D94" stroke-width="3"/>
+  <g fill="#A6DACA">
+    <circle cx="821" cy="62" r="6" fill="#FF7443"/><circle cx="842" cy="62" r="6" fill="#FFD287"/><circle cx="863" cy="62" r="6"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M823 117L831 125L848 107M823 162L831 170L848 152" stroke="#8AE3B5" stroke-width="7"/>
+    <path d="M826 198L844 216M844 198L826 216" stroke="#FF7443" stroke-width="7"/>
+    <path d="M870 117H919M870 162H905M870 207H939" stroke="#FFF0CE" stroke-width="10"/>
+    <path d="M939 117H1004M925 162H981M959 207H1005" stroke="#719F99" stroke-width="10"/>
+  </g>
+
+  <g transform="translate(1025 165)">
+    <g transform="rotate(-48)" stroke="#102A32" stroke-width="5">
+      <rect x="-10" y="65" width="20" height="52" fill="#F9CA7A"/>
+      <rect x="-19" y="94" width="38" height="84" rx="14" fill="#FF7443"/>
+      <path d="M-9 108V159" stroke="#FFCC8B" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <circle r="81" fill="#0B252D" stroke="#143E41" stroke-width="5"/>
+    <circle r="68" fill="#FFE4AE" stroke="#F9C575" stroke-width="6"/>
+    <path d="M-53-12A55 55 0 0 1-15-53" fill="none" stroke="#FFF9E7" stroke-width="6" stroke-linecap="round"/>
+    <g transform="translate(-40 -40) scale(8)">
+      <path fill="#102D34" d="M2 0H3V1H2ZM7 0H8V1H7ZM3 1H7V2H8V4H9V3H10V5H8V6H10V7H8V8H10V10H9V9H7V10H3V9H1V10H0V8H2V7H0V6H2V5H0V3H1V4H2V2H3Z"/>
+      <path fill="#FF763F" d="M2 5H4.5V9H3V8H2ZM5.5 5H8V8H7V9H5.5Z"/>
+      <path fill="#FFF3D6" d="M3 2H4V3H3ZM6 2H7V3H6Z"/>
+    </g>
+  </g>
 </svg>

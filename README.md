@@ -8,25 +8,27 @@ Joinville, Brazil &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/felipe
 <details>
 <summary>Em português</summary>
 
-Trabalho com QA desde 2015. Comecei testando sistemas fiscais na Thomson Reuters e hoje, pela Amaris, lidero a validação de ponta a ponta de serviços para carros conectados na Renault.
+Sou o Felipe. Comecei em QA em 2015, testando sistemas fiscais para desktop e web. Depois vieram os testes de reconhecimento facial em celulares, as APIs e os sistemas que trocam mensagens via Kafka. Hoje lidero testes de ponta a ponta e continuo escrevendo automações.
 
-Imagina que você pediu pelo celular pra ligar o ar-condicionado do carro. A API aceitou o comando, mas o carro ficou sem sinal. **O que deveria aparecer no app?**
+Uma pergunta que faço quando um teste passa é **“o que a gente acabou de provar?”** No exemplo de recuperação de senha aqui embaixo, o teste confirma que apareceu a mensagem de envio. Pra saber se o e-mail chegou e se o link funciona, eu precisaria ir além da tela.
 
-É o tipo de pergunta que levo para o pessoal de produto e desenvolvimento. A partir daí, acompanho o caminho do comando, confiro os eventos de retorno e defino com o time o que dá pra simular e o que precisa ser testado no carro.
-
-Logo abaixo, separei três exemplos de código dos meus projetos de estudo e desafios técnicos.
+Também já atuei como Product Owner voluntário e criei uma suíte de testes de API do zero depois de comparar Datadog e Cypress.
 
 </details>
 
-I started out testing tax software at Thomson Reuters in 2015. These days, I work at **Amaris Consulting**, where I lead end-to-end testing for **Renault’s connected car services**.
+I started in QA in 2015, testing tax software on desktop and web. Since then, I’ve tested facial recognition on mobile devices and traced messages between services using Kafka. Today I lead end-to-end testing and write automation as an **SDET**.
 
-Say you tap “Start AC” on your phone. The API accepts the request, but the car goes offline. **What should the app tell you?**
+When a test passes, I like to ask **“What did we just prove?”**
 
-I work through questions like this with product and engineering teams across Brazil, France and China. I trace the command through the services and check what comes back. Then we decide which parts we can simulate and where we need the car itself.
+Take the password reset example below. The test confirms that the app says it sent an email. I’d still need to check the inbox and follow the link to know whether someone could actually reset their password.
 
-## Three tests I’d show you
+## Three tests from my portfolio
 
-A few examples from my coursework and technical assessments.
+These examples come from coursework and technical assessments.
+
+### [Resetting a password by email or text](https://github.com/FelipeRubelBorges/NinjaOne/blob/main/cypress/e2e/features/forgotPassword.feature) · Cucumber
+
+I wrote separate scenarios for email and SMS, including invalid addresses and phone numbers. The [GitHub Actions workflow](https://github.com/FelipeRubelBorges/NinjaOne/blob/main/.github/workflows/main.yml) saves the Cypress report after a successful run.
 
 ### [Adding a label to a GitLab issue](https://github.com/FelipeRubelBorges/Cypress-gitlab/blob/main/cypress/e2e/gui/setLabelOnIssue.cy.js) · Cypress
 
@@ -36,18 +38,18 @@ I create the issue and label through the API. In the browser, I apply the label 
 
 I put *Resident Evil* in the catalog through the API, then try to add it again through the form. The test checks the exact message the user sees.
 
-### [Resetting a password by email or text](https://github.com/FelipeRubelBorges/NinjaOne/blob/main/cypress/e2e/features/forgotPassword.feature) · Cucumber
+## Beyond the code
 
-The email flow ends with a confirmation. The SMS flow asks for a code. I wrote separate scenarios for both paths, including invalid inputs. [GitHub Actions workflow](https://github.com/FelipeRubelBorges/NinjaOne/blob/main/.github/workflows/main.yml).
+**Choosing an API testing tool.** I put together a proof of concept comparing Datadog and Cypress. Once our tech lead chose Datadog, I built the team’s API test suite from scratch.
+
+**Working on the product side.** I volunteered as a Product Owner on a university project for web and mobile. I gathered requirements directly from the client, planned the backlog with the developers, tested what we built and trained the people who used it.
 
 <details>
-<summary><strong>More about my background</strong></summary>
+<summary><strong>Tools, education and certifications</strong></summary>
 
-Before Renault, I tested microservices and Kafka integrations for ExxonMobil at Pantheon, worked on a Thomson Reuters project at Vetor IT and tested facial recognition on mobile at TOTVS Labs.
+I write tests in JavaScript, TypeScript and Java with Playwright, Cypress and Selenium. I also use Postman and Bruno to explore APIs, SQL to check data, and Dynatrace and Datadog to investigate failures. I’ve worked on pipelines with Jenkins, GitHub Actions and GitLab CI/CD.
 
-Most of my automation work is in JavaScript, TypeScript and Java. I use Postman and Bruno to explore APIs, SQL to check the data, and Dynatrace and Datadog to trace failures across services.
-
-I’m based in Joinville, Santa Catarina. I speak Portuguese, English and Spanish.
+I speak Portuguese, English and Spanish.
 
 - MBA in Leadership, Team Management and Productivity · PUCRS
 - BSc in Information Systems · Católica de Santa Catarina
