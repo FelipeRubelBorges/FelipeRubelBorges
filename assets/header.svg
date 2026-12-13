@@ -2,12 +2,12 @@
   <title id="title">Felipe Rubel Borges · Senior QA Automation Engineer</title>
   <desc id="desc">Three test cases in a test runner. Two pass. A magnifier reveals a pixel bug in the failed case.</desc>
   <rect width="1200" height="300" fill="#FBF1DA"/>
-  <text x="48" y="142" fill="#123338" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-weight="bold" font-size="67" letter-spacing="-2">Felipe Rubel Borges</text>
+  <text x="48" y="142" fill="#123338" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-weight="bold" textLength="563" lengthAdjust="spacingAndGlyphs" font-size="65" letter-spacing="-2">Felipe Rubel Borges</text>
   <text x="52" y="202" fill="#255653" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif" font-size="39">Senior QA Automation Engineer</text>
 
   <g fill="none" stroke="#90B5A8" stroke-width="4">
-    <path d="M675 115H733L767 81H820M708 150H830M690 185H731L775 229H830M1040 97H1094L1136 55H1200M1075 136H1128L1150 114H1200M1055 173H1200"/>
-    <circle cx="668" cy="115" r="7"/><circle cx="700" cy="150" r="7"/><circle cx="682" cy="185" r="7"/>
+    <path d="M726 115H733L767 81H820M743 150H830M725 185H731L775 229H830M1040 97H1094L1136 55H1200M1075 136H1128L1150 114H1200M1055 173H1200"/>
+    <circle cx="719" cy="115" r="7"/><circle cx="735" cy="150" r="7"/><circle cx="717" cy="185" r="7"/>
   </g>
   <g fill="#FF7443">
     <circle cx="750" cy="98" r="7"/><circle cx="1115" cy="76" r="7"/><circle cx="1164" cy="173" r="7"/>
